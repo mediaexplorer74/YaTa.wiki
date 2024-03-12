@@ -54,7 +54,7 @@ Windows Phone 8
 - приложение показывает подробную информацию о водителе и его автомобиле;
 - движение водителя видно на карте.
 
-Источник: https://windows-phone.su/applications/work/637-taksi.html
-2016 © Windows Phone Community
+Источник: [Windows Phone Community](https://windows-phone.su/applications/work/637-taksi.html)
+
 
 Теги: #Windows, #Lumia, #Nokia, #Microsoft, #Майкрософт
