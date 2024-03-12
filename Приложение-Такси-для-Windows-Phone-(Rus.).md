@@ -4,13 +4,12 @@
 
 ## Про Яндекс Такси для Windows Phone
 Чтобы Вам было более понятно что из себя раньше (да и сейчас) представляло/ет приложение Я.Такси, ниже Вы можете посмотреть несколько скриншотов:
-![](Images/shot01.png)
-![](Images/shot02.png)
-![](Images/shot03.png)
-![](Images/shot04.png)
-![](Images/shot05.png)
-![](Images/shot06.png)
 
+![image](https://github.com/mediaexplorer74/YaTa/assets/12032735/2d4ee3c7-19e7-4c2a-afb4-3c8a299f789a)
+![image](https://github.com/mediaexplorer74/YaTa/assets/12032735/eacdc790-5e6c-4745-a5bf-068ce2800302)
+![image](https://github.com/mediaexplorer74/YaTa/assets/12032735/ce4f0ebb-6c23-41a5-8860-08a72a4e48c8)
+![image](https://github.com/mediaexplorer74/YaTa/assets/12032735/8bb036ac-dff4-4865-9730-efbe71daa599)
+![image](https://github.com/mediaexplorer74/YaTa/assets/12032735/4938180e-8893-481b-a23b-04dc7862bfaa)
 
 ## Описание продукта 
 Устанавливая приложение Такси, Вы подтверждаете согласие со следующим: условиями использования и принимаете отказ от ответственности. Все материалы на нашем сайте предназначены лишь для ознакомительных целей.
